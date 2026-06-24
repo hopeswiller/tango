@@ -3,5 +3,5 @@ docker==4.2.2
 flake8==3.8.3
 newrelic==5.14.1.144
 pyfiglet==0.8.post1
-pytest==5.3.5
+pytest==9.0.3
 schedule==0.6.0
